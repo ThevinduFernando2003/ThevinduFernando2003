@@ -11,7 +11,7 @@
 📚 Programme  : B.Sc. in Computer Science & Engineering
 🌍 Based in   : Sri Lanka
 📧 Email      : thevindufernando0315@gmail.com
-'''
+```
 
 
 <!-- ========== TECH STACK SECTION ========== -->
