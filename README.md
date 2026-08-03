@@ -5,12 +5,13 @@
 👋  About Me
 <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThevinduFernando2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=FFFFFF&cache_seconds=21600" width="340" alt="Most used languages"/>
 
+```yaml
 🧑‍💻 Name       : Thevindu Fernando
 🎓 University : University of Moratuwa, Sri Lanka
 📚 Programme  : B.Sc. in Computer Science & Engineering
 🌍 Based in   : Sri Lanka
 📧 Email      : thevindufernando0315@gmail.com
-
+'''
 
 
 <!-- ========== TECH STACK SECTION ========== -->
