@@ -4,7 +4,7 @@
 <!-- ========== ABOUT ME SECTION ========== -->
 👋  About Me
 <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThevinduFernando2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=FFFFFF&cache_seconds=21600" width="340" alt="Most used languages"/>
-yaml
+
 🧑‍💻 Name       : Thevindu Fernando
 🎓 University : University of Moratuwa, Sri Lanka
 📚 Programme  : B.Sc. in Computer Science & Engineering
@@ -15,9 +15,10 @@ yaml
 
 <!-- ========== TECH STACK SECTION ========== -->
 🧰  Tech Stack
-<p> <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript,typescript,html,css,react,nodejs&perline=10" alt="Python, Java, C++, C, JavaScript, TypeScript, HTML5, CSS3, React, Node.js"/> </p> <p> <img src="https://skillicons.dev/icons?i=mysql,postgresql,git,github,vscode,figma,pandas,scikitlearn&perline=10" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Figma, Pandas, scikit-learn"/> </p> <!-- Not covered by skillicons.dev — kept as chips so nothing gets dropped --> <p> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/> <img src="https://img.shields.io/badge/Statsmodels-0072B2?style=flat-square"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> </p>
+<p> <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript,typescript,html,css,react,nodejs&perline=10" alt="Python, Java, C++, C, JavaScript, TypeScript, HTML5, CSS3, React, Node.js"/> </p> <p> <img src="https://skillicons.dev/icons?i=mysql,postgresql,git,github,vscode,figma,pandas,scikitlearn&perline=10" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Figma, Pandas, scikit-learn"/> </p> 
+<!-- Not covered by skillicons.dev — kept as chips so nothing gets dropped --> 
+<p> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/> <img src="https://img.shields.io/badge/Statsmodels-0072B2?style=flat-square"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> </p>
 
-<sub>🛠️ Stack above is a starting point — swap in whatever you actually reach for daily (frameworks, databases, cloud, etc.) so it stays honest as your skills grow.</sub>
 
 <!-- ========== GITHUB STATS SECTION ========== -->
 📈  GitHub Analytics
