@@ -1,3 +1,6 @@
+<!-- ========== HEADER SECTION ========== --> 
+<div align="center"> <!-- Animated wave banner — deep-blue-to-cyan gradient, distinct from a gold/amber theme --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=180&section=header&text=Thevindu%20Fernando&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=32&desc=CSE%20Undergraduate%20%40%20University%20of%20Moratuwa&descSize=18&descAlignY=52&descAlign=50" width="100%"/> <!-- Typing SVG --> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&height=50&lines=%F0%9F%9A%80+Building+things+that+actually+ship;%F0%9F%A7%A0+Curious+about+AI%2C+one+model+at+a+time;%F0%9F%92%BB+Debugging+life%2C+one+commit+at+a+time" alt="Typing SVG" /> </a> </div>
+
 <!-- ========== ABOUT ME SECTION ========== -->
 👋  About Me
 <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThevinduFernando2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=FFFFFF&cache_seconds=21600" width="340" alt="Most used languages"/>
