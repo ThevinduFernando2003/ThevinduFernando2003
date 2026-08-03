@@ -3,7 +3,7 @@
 
 <!-- ========== ABOUT ME SECTION ========== -->
 👋  About Me
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThevinduFernando2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=FFFFFF&cache_seconds=21600" width="340" alt="Most used languages"/>
+<img align="right" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ThevinduFernando2003&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=FFFFFF&cache_seconds=21600" width="340" alt="Most used languages"/>
 
 ```yaml
 🧑‍💻 Name       : Thevindu Fernando
@@ -24,8 +24,6 @@
 <!-- ========== GITHUB STATS SECTION ========== -->
 📈  GitHub Analytics
 <div align="center">
-
-Show Image
 
 <br/> <a href="https://github.com/ThevinduFernando2003"> <img src="https://streak-stats.demolab.com?user=ThevinduFernando2003&hide_border=true&background=0D1117&stroke=00C9A7&ring=00C9A7&fire=2C5364&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C9A7&sideLabels=FFFFFF&dates=8B949E" alt="GitHub Streak"/> </a>
 
