@@ -35,8 +35,6 @@
 
 <br/><br/>
 
-<!-- Trophy case --> 
-<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=ThevinduFernando2003&theme=algolia&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/> </div>
 
 <!-- ========== CONNECT SECTION ========== -->
 🤝  Let's Connect
