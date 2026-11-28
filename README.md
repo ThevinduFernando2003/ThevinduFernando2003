@@ -35,7 +35,6 @@
 | [geojupyter/jupytergis](https://github.com/geojupyter/jupytergis) | Layer name shown first and focused in the Add layer dialog |
 | [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | Safer handling of the `git_log` count argument |
 | [prod-forge/frontend](https://github.com/prod-forge/frontend) | Hid decorative icons from screen readers, plus two clean-up refactors |
-| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | My first merged open-source pull request |
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3AThevinduFernando2003+-user%3AThevinduFernando2003">All my open-source pull requests →</a>
 
