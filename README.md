@@ -26,6 +26,20 @@
 <p> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/> <img src="https://img.shields.io/badge/Statsmodels-0072B2?style=flat-square"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> </p>
 
 
+<!-- ========== OPEN SOURCE SECTION ========== -->
+🌱  Open Source Contributions
+
+| Project | What I worked on |
+|---|---|
+| [azukds/tubular](https://github.com/azukds/tubular) | Speed benchmarks for transformers, and a fix so `get_transform_exprs` always returns a list |
+| [geojupyter/jupytergis](https://github.com/geojupyter/jupytergis) | Layer name shown first and focused in the Add layer dialog |
+| [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | Safer handling of the `git_log` count argument |
+| [prod-forge/frontend](https://github.com/prod-forge/frontend) | Hid decorative icons from screen readers, plus two clean-up refactors |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | My first merged open-source pull request |
+
+<a href="https://github.com/pulls?q=is%3Apr+author%3AThevinduFernando2003+-user%3AThevinduFernando2003">All my open-source pull requests →</a>
+
+
 <!-- ========== GITHUB STATS SECTION ========== -->
 📈  GitHub Analytics
 <div align="center">
