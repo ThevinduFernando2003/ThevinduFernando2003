@@ -1,5 +1,5 @@
 <!-- ========== HEADER SECTION ========== --> 
-<div align="center"> <!-- Background wave, no text yet — the "signature" and printed name are layered on top via the two SVGs below --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=200&section=header" width="100%"/> <!-- "Signature": cursive, single-pass typing animation, like it's being signed --> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Mrs+Saint+Delafield&weight=500&size=64&duration=2200&pause=100000&repeat=false&color=00C9A7&center=true&vCenter=true&width=500&height=90&lines=Thevindu" alt="Signature: Thevindu" /> </a> <!-- Clearly printed full name --> <h2 style="letter-spacing: 4px;">T H E V I N D U &nbsp; F E R N A N D O</h2> <p><sub>CSE Undergraduate @ University of Moratuwa</sub></p> <!-- Second line: rotating taglines, plain monospace font --> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%9A%80+Building+things+that+actually+ship;%F0%9F%A7%A0+Curious+about+AI%2C+one+model+at+a+time;%F0%9F%92%BB+Debugging+life%2C+one+commit+at+a+time" alt="Typing SVG" /> </a>
+<div align="center"> <!-- Background wave, no text yet — the "signature" and printed name are layered on top via the two SVGs below --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=200&section=header" width="100%"/> <!-- "Signature": cursive, single-pass typing animation, like it's being signed --> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Mrs+Saint+Delafield&weight=500&size=64&duration=2200&pause=100000&repeat=false&color=00C9A7&center=true&vCenter=true&width=500&height=90&lines=Thevindu" alt="Signature: Thevindu" /> </a> <!-- Clearly printed full name --> <h2 style="letter-spacing: 4px;">T H E V I N D U &nbsp; F E R N A N D O</h2> <p><sub>Software Engineer Intern @ Axienta · Vendix AI &nbsp;|&nbsp; CSE Undergraduate @ University of Moratuwa</sub></p> <!-- Second line: rotating taglines, plain monospace font --> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%9A%80+Building+things+that+actually+ship;%F0%9F%A7%A0+Curious+about+AI%2C+one+model+at+a+time;%F0%9F%92%BB+Debugging+life%2C+one+commit+at+a+time" alt="Typing SVG" /> </a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-thevindufernando2003.github.io-0D1117?style=for-the-badge&logo=vercel&logoColor=00C9A7)](https://thevindufernando2003.github.io/)
 
@@ -11,9 +11,12 @@
 
 ```yaml
 🧑‍💻 Name       : Thevindu Fernando
+💼 Role       : Software Engineer Intern — Axienta (Pvt) Ltd / Vendix AI (Pvt) Ltd
 🎓 University : University of Moratuwa, Sri Lanka
-📚 Programme  : B.Sc. in Computer Science & Engineering
-🌍 Based in   : Sri Lanka
+📚 Programme  : B.Sc. Eng. (Hons) in Computer Science & Engineering
+📝 Research   : MERCon 2026 paper — Best Paper Award nominee
+🏊 Also       : University Colours for Swimming (2024, 2025)
+🌍 Based in   : Colombo, Sri Lanka
 🌐 Website    : https://thevindufernando2003.github.io/
 📧 Email      : thevindufernando0315@gmail.com
 ```
@@ -26,15 +29,52 @@
 <p> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/> <img src="https://img.shields.io/badge/Statsmodels-0072B2?style=flat-square"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> </p>
 
 
+<!-- ========== FEATURED PROJECTS ========== -->
+🚀  Featured Projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **LearnMate AI** | AI study platform for Sri Lankan legal education — Qwen 2.5 LoRA fine-tune, Qdrant RAG, Gemini fallback | [Code](https://github.com/LearnMateAI/project) |
+| **CeylonGuide AI** | Multilingual AI travel companion with crowd-aware itineraries — SLTDA Start-Up Competition 2026 | [Code](https://github.com/ThevinduFernando2003/CeylonGuide-AI) |
+| **MedBridge AI** | Multi-agent healthcare navigator built in 12 hours at AgenTrix 2026 | [Code](https://github.com/ThevinduFernando2003/MedBridge-Dream4) |
+| **HemasSCRG** | R-GCN supply-chain risk graph — Top 30, Hemas AITHON 2026 | [Code](https://github.com/TeamDream4/Hemas_Project) |
+| **Park Ceylon** | AI smart parking with YOLOv8 gate-cams and availability forecasts — Idealize 2026 | [Org](https://github.com/Park-Ceylon-Idealize-2026) |
+| **AgriSenseNet** | Precision-agriculture IoT platform: ESP32 → MQTT → Kafka → FastAPI + ML | [Code](https://github.com/AgriSenseNet/agri-dashboard) |
+| **One in a Million** | Every visitor gets a unique number until 1,000,000 are gone — atomic Redis Lua | [Live](https://one-in-a-million-nine.vercel.app) · [Code](https://github.com/ThevinduFernando2003/one-in-a-million) |
+| **Swim Scoring** | Live multi-meet scoring for swimming championships | [Live](https://swim-scoring-app.vercel.app) · [Code](https://github.com/ThevinduFernando2003/Swim-scoring-App) |
+| **Games Hub** | 50 survival-style mind games, solo or pass-the-phone, offline PWA | [Live](https://games-hub-blue.vercel.app/#/) |
+
+<a href="https://thevindufernando2003.github.io/#projects">Screenshots and more projects on my portfolio →</a>
+
+
+<!-- ========== PUBLICATIONS ========== -->
+📄  Publications
+
+- **Impact of Cyclone Ditwah on the Colombo Stock Exchange: An Event Study on Market Reactions to Natural Disasters** — MERCon 2026 (joint first author, nominated for Best Paper). [Paper](https://thevindufernando2003.github.io/papers/cyclone-ditwah-cse-event-study.pdf) · [Code & data](https://github.com/dehanf/Disaster-Shock-Market-Response) · [ResearchGate](https://www.researchgate.net/profile/Thevindu-Fernando)
+
+
+<!-- ========== WRITING ========== -->
+✍️  Latest on Medium
+
+- [The Learning Process of Mastering DSA](https://medium.com/@thevindufernando0315/the-learning-process-of-mastering-dsa-6dc88bafda57)
+- [I Ranked #74 Out of 1,983 Building an AI WhatsApp Router in 24 Hours](https://medium.com/@thevindufernando0315/i-ranked-74-out-of-1-983-building-an-ai-whatsapp-router-in-24-hours-d167e1423f17)
+- [What a Cyclone Taught Us About How Frontier Markets Actually Absorb Shocks](https://medium.com/@thevindufernando0315/what-a-cyclone-taught-us-about-how-frontier-markets-actually-absorb-shocks-72a025c69e75)
+- [DSA Fundamentals: Where Do You Even Start?](https://medium.com/@thevindufernando0315/dsa-fundamentals-where-do-you-even-start-6ded3e1a80cb)
+
+<a href="https://medium.com/@thevindufernando0315">All stories →</a>
+
+
 <!-- ========== OPEN SOURCE SECTION ========== -->
 🌱  Open Source Contributions
 
 | Project | What I worked on |
 |---|---|
+| [vacanza/holidays](https://github.com/vacanza/holidays) | Holiday data for Northern Mariana Islands and Bangladesh (merged), plus Sri Lanka 2027 |
 | [azukds/tubular](https://github.com/azukds/tubular) | Speed benchmarks for transformers, and a fix so `get_transform_exprs` always returns a list |
 | [geojupyter/jupytergis](https://github.com/geojupyter/jupytergis) | Layer name shown first and focused in the Add layer dialog |
 | [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) | Safer handling of the `git_log` count argument |
 | [prod-forge/frontend](https://github.com/prod-forge/frontend) | Hid decorative icons from screen readers, plus two clean-up refactors |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | My first open-source PR |
 | [th30d4y/OpenLearnX](https://github.com/th30d4y/OpenLearnX) | Made the quiz, coding and course pages use the configured backend URL instead of a hardcoded localhost |
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3AThevinduFernando2003+-user%3AThevinduFernando2003">All my open-source pull requests →</a>
@@ -54,10 +94,25 @@
 
 <br/><br/>
 
+</div>
+
 
 <!-- ========== CONNECT SECTION ========== -->
 🤝  Let's Connect
-<div align="center"> <a href="https://thevindufernando2003.github.io/" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00C9A7" alt="Portfolio Website"/> </a> &nbsp; <a href="https://www.linkedin.com/in/thevindu-fernando-4a63b3283/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C9A7" alt="LinkedIn"/> </a> &nbsp; <a href="mailto:thevindufernando0315@gmail.com"> <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00C9A7" alt="Gmail"/> </a> &nbsp; <a href="mailto:thevinduf.23@cse.mrt.ac.lk"> <img src="https://img.shields.io/badge/University_Email-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=00C9A7" alt="University Email"/> </a> &nbsp; <a href="https://github.com/ThevinduFernando2003" target="_blank"> <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00C9A7" alt="GitHub"/> </a> </div>
+<div align="center">
+
+<a href="https://thevindufernando2003.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00C9A7" alt="Portfolio website"/></a> &nbsp;
+<a href="https://www.linkedin.com/in/thevindu-fernando-4a63b3283/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C9A7" alt="LinkedIn"/></a> &nbsp;
+<a href="https://www.researchgate.net/profile/Thevindu-Fernando"><img src="https://img.shields.io/badge/ResearchGate-0D1117?style=for-the-badge&logo=researchgate&logoColor=00C9A7" alt="ResearchGate"/></a> &nbsp;
+<a href="https://medium.com/@thevindufernando0315"><img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00C9A7" alt="Medium"/></a> &nbsp;
+<a href="https://www.hackerrank.com/profile/thevindufernando"><img src="https://img.shields.io/badge/HackerRank-0D1117?style=for-the-badge&logo=hackerrank&logoColor=00C9A7" alt="HackerRank"/></a> &nbsp;
+<a href="https://www.instagram.com/fernando_thevindu/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00C9A7" alt="Instagram"/></a> &nbsp;
+<a href="https://www.youtube.com/watch?v=4QBQeXTYpYI"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=00C9A7" alt="YouTube"/></a> &nbsp;
+<a href="mailto:thevindufernando0315@gmail.com"><img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00C9A7" alt="Gmail"/></a> &nbsp;
+<a href="mailto:thevinduf.23@cse.mrt.ac.lk"><img src="https://img.shields.io/badge/University_Email-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=00C9A7" alt="University email"/></a> &nbsp;
+<a href="mailto:thevindu.fernando@vendixai.com"><img src="https://img.shields.io/badge/Work_Email-0D1117?style=for-the-badge&logo=maildotru&logoColor=00C9A7" alt="Work email"/></a>
+
+</div>
 
 <!-- ========== FOOTER ========== --> 
 <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:2C5364,100:0F2027&height=120&section=footer" width="100%"/> <br/>
@@ -65,19 +120,3 @@
 ⭐️ From Thevindu Fernando — always building, always learning.
 
 </div>
-
-<!--
-**ThevinduFernando2003/ThevinduFernando2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
- 🔭 I’m currently working on 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ThevinduFernando2003&layout=compact&theme=vision-glow)
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
