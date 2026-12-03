@@ -21,6 +21,7 @@
 🌐 Website    : https://thevindufernando2003.github.io/
 🔬 Scholar    : https://scholar.google.com/citations?user=PvZ84I0AAAAJ&hl=en
 🆔 ORCID      : https://orcid.org/0009-0003-7084-5279
+📊 Kaggle     : https://www.kaggle.com/thevifernando
 📺 YouTube    : https://www.youtube.com/@ThevinduFernando
 📧 Email      : thevindufernando0315@gmail.com
 ```
@@ -111,6 +112,7 @@
 <a href="https://orcid.org/0009-0003-7084-5279"><img src="https://img.shields.io/badge/ORCID-0D1117?style=for-the-badge&logo=orcid&logoColor=00C9A7" alt="ORCID"/></a> &nbsp;
 <a href="https://www.researchgate.net/profile/Thevindu-Fernando"><img src="https://img.shields.io/badge/ResearchGate-0D1117?style=for-the-badge&logo=researchgate&logoColor=00C9A7" alt="ResearchGate"/></a> &nbsp;
 <a href="https://medium.com/@thevindufernando0315"><img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00C9A7" alt="Medium"/></a> &nbsp;
+<a href="https://www.kaggle.com/thevifernando"><img src="https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=00C9A7" alt="Kaggle"/></a> &nbsp;
 <a href="https://www.hackerrank.com/profile/thevindufernando"><img src="https://img.shields.io/badge/HackerRank-0D1117?style=for-the-badge&logo=hackerrank&logoColor=00C9A7" alt="HackerRank"/></a> &nbsp;
 <a href="https://www.instagram.com/fernando_thevindu/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00C9A7" alt="Instagram"/></a> &nbsp;
 <a href="https://www.youtube.com/watch?v=4QBQeXTYpYI"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=00C9A7" alt="YouTube"/></a> &nbsp;
