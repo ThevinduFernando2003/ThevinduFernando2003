@@ -19,6 +19,8 @@
 🏊 Also       : University Colours for Swimming (2024, 2025)
 🌍 Based in   : Colombo, Sri Lanka
 🌐 Website    : https://thevindufernando2003.github.io/
+🔬 Scholar    : https://scholar.google.com/citations?user=PvZ84I0AAAAJ&hl=en
+🆔 ORCID      : https://orcid.org/0009-0003-7084-5279
 📺 YouTube    : https://www.youtube.com/@ThevinduFernando
 📧 Email      : thevindufernando0315@gmail.com
 ```
@@ -52,7 +54,7 @@
 <!-- ========== PUBLICATIONS ========== -->
 📄  Publications
 
-- **Impact of Cyclone Ditwah on the Colombo Stock Exchange: An Event Study on Market Reactions to Natural Disasters** — MERCon 2026 (joint first author, nominated for Best Paper). [Paper](https://thevindufernando2003.github.io/papers/cyclone-ditwah-cse-event-study.pdf) · [Code & data](https://github.com/dehanf/Disaster-Shock-Market-Response) · [ResearchGate](https://www.researchgate.net/profile/Thevindu-Fernando)
+- **Impact of Cyclone Ditwah on the Colombo Stock Exchange: An Event Study on Market Reactions to Natural Disasters** — MERCon 2026 (joint first author, nominated for Best Paper). [Paper](https://thevindufernando2003.github.io/papers/cyclone-ditwah-cse-event-study.pdf) · [Code & data](https://github.com/dehanf/Disaster-Shock-Market-Response) · [Google Scholar](https://scholar.google.com/citations?user=PvZ84I0AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0003-7084-5279) · [ResearchGate](https://www.researchgate.net/profile/Thevindu-Fernando)
 
 
 <!-- ========== WRITING ========== -->
@@ -105,6 +107,8 @@
 
 <a href="https://thevindufernando2003.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00C9A7" alt="Portfolio website"/></a> &nbsp;
 <a href="https://www.linkedin.com/in/thevindu-fernando-4a63b3283/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C9A7" alt="LinkedIn"/></a> &nbsp;
+<a href="https://scholar.google.com/citations?user=PvZ84I0AAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google_Scholar-0D1117?style=for-the-badge&logo=googlescholar&logoColor=00C9A7" alt="Google Scholar"/></a> &nbsp;
+<a href="https://orcid.org/0009-0003-7084-5279"><img src="https://img.shields.io/badge/ORCID-0D1117?style=for-the-badge&logo=orcid&logoColor=00C9A7" alt="ORCID"/></a> &nbsp;
 <a href="https://www.researchgate.net/profile/Thevindu-Fernando"><img src="https://img.shields.io/badge/ResearchGate-0D1117?style=for-the-badge&logo=researchgate&logoColor=00C9A7" alt="ResearchGate"/></a> &nbsp;
 <a href="https://medium.com/@thevindufernando0315"><img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00C9A7" alt="Medium"/></a> &nbsp;
 <a href="https://www.hackerrank.com/profile/thevindufernando"><img src="https://img.shields.io/badge/HackerRank-0D1117?style=for-the-badge&logo=hackerrank&logoColor=00C9A7" alt="HackerRank"/></a> &nbsp;
