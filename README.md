@@ -39,7 +39,7 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **LearnMate AI** | AI study platform for Sri Lankan legal education — Qwen 2.5 LoRA fine-tune, Qdrant RAG, Gemini fallback | [Code](https://github.com/LearnMateAI/project) |
+| **LearnMate AI** | AI study platform for Sri Lankan legal education — hybrid Qdrant RAG with a grader model; Qwen 2.5 LoRA fine-tune evaluated (not shipped) | [Code](https://github.com/LearnMateAI/project) |
 | **CeylonGuide AI** | Multilingual AI travel companion with crowd-aware itineraries — SLTDA Start-Up Competition 2026 | [Code](https://github.com/ThevinduFernando2003/CeylonGuide-AI) |
 | **MedBridge AI** | Multi-agent healthcare navigator built in 12 hours at AgenTrix 2026 | [Code](https://github.com/ThevinduFernando2003/MedBridge-Dream4) |
 | **HemasSCRG** | R-GCN supply-chain risk graph — Top 30, Hemas AITHON 2026 | [Code](https://github.com/TeamDream4/Hemas_Project) |
